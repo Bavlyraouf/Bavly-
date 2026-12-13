@@ -1,0 +1,19 @@
+Act as an expert Full-Stack Web Developer. Build a complete, responsive, and modern Attendance Management System (نظام حضور وانصراف) in Arabic (RTL layout).
+
+### Core Requirements:
+1. **Employee Portal (واجهة الموظفين):**
+   - A clean, simple screen where an employee enters their unique **Employee Code (كود الموظف)**.
+   - Two clear buttons: **"تسجيل حضور" (Check-in)** and **"تسجيل انصراف" (Check-out)**.
+   - Automatic timestamp capture (Date & Exact Time) upon clicking.
+   - Instant confirmation message showing the employee's name, action taken, and exact time.
+   - Prevent duplicate check-ins on the same day without checking out first, and prevent check-out without a prior check-in.
+
+2. **Private Admin Dashboard (لوحة تحكم الأدمن - لينك برايفت):**
+   - Accessible via a secret URL parameter (e.g., `/?admin=secret123`) OR a hidden "Admin Login" button protected by a specific Admin PIN/Password (default: `2026`).
+   - **Employee Management:** Ability to add, edit, or delete employees and assign each a unique Employee Code and Name.
+   - **Live Attendance Log & Editing:** A table showing all check-in and check-out records. The admin MUST be able to **edit any timestamp** or **add/delete a record** manually in case an employee forgets or makes a mistake.
+   - **Monthly Hours Summary (تجميع الساعات الشهري):** Automatically calculate the total working hours for each employee per month based on their check-in and check-out times. Include a month filter and an **"Export to Excel/CSV" (تصدير إكسل)** button.
+
+3. **Data Persistence & Technical Setup:**
+   - Use **Firebase Firestore** (provide clear placeholder config variables at the top of the code with comments on where to paste Firebase keys) so data is synced across devices in real-time, with a fallback to `localStorage` so the app works immediately in the preview environment.
+   - Clean, professional UI using Tailwind CSS, modern Arabic typography (e.g., Cairo font), and clear visual indicators (green for check-in, red/orange for check-out).
